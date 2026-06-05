@@ -3,6 +3,6 @@ mygoapi
 
 add chart:
 ```
-helm repo add goapi https://mostafamazarei65.github.io/helm-repo/goapp-0.1.0.tgz
+helm repo add goapi https://github.com/mostafamazarei65/helm-repo/
 helm install test goapi/goapi
 ```
